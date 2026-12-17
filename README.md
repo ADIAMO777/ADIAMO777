@@ -209,7 +209,7 @@ I'm always interested in connecting with developers, collaborating on meaningful
 
 <div align="center">
 
-### 💙 Thanks for visiting my profile!
+### 💙💙💙 Thanks for visiting my profile!💙💙💙
 
 *Building today. Improving tomorrow.*
 
