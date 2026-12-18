@@ -106,7 +106,7 @@ A backend development project focused on building and understanding REST API fun
 - Backend application structure.
 - Testing and verifying API responses.
 
-🔗 [View Backend Project Repository](https://github.com/ADIAMO777/the-backend-project)
+🔗 [View Backend Project Of Business Platform API](https://bussines-platform-api.netlify.app/)
 
 ### 3. MiniBank
 
@@ -124,7 +124,7 @@ Technologies highlighted in the project include Node.js, Python, PostgreSQL, Red
 
 A restaurant website project focused on presenting a restaurant brand, menu, pricing and customer-facing information.
 
-🔗 [Explore LA-BELLA-BITES](https://github.com/ADIAMO777/LA-BELLA-BITES)
+🔗 [Explore LA-BELLA-BITES](https://la-bella-bites.vercel.app/)
 
 ### 🌐 More Projects
 
